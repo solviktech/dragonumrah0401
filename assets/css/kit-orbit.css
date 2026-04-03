@@ -1,0 +1,492 @@
+/*
+ * kit-orbit.css
+ * Dragon Umrah — Pilgrim Kits orbit module styles
+ * Adapted from the standalone kit module (style.css) with .kit- prefix
+ * to integrate cleanly inside the dark main site without class conflicts.
+ * Animation keyframes are scoped with -kit suffix.
+ * Core orbit logic and spotlight scaling are preserved exactly.
+ */
+
+/* ─── Kit CSS variables (scoped) ─────────────────────────────────────── */
+.kit-page-shell {
+  --kit-orbit-size: min(78vw, 860px);
+  --kit-orbit-radius: calc(var(--kit-orbit-size) / 2 - clamp(54px, 8vw, 84px));
+  --kit-orbit-duration: 54s;
+  --kit-card-width: min(22rem, 50vw);
+  --kit-icon-size: clamp(74px, 7vw, 106px);
+
+  --kit-bg: #191612;
+  --kit-bg-deep: #110f0d;
+  --kit-text: #f3ede5;
+  --kit-muted: rgba(243, 237, 229, 0.66);
+  --kit-accent: #d2b36b;
+  --kit-accent-soft: rgba(210, 179, 107, 0.14);
+  --kit-border: rgba(210, 179, 107, 0.18);
+  --kit-panel: rgba(255, 255, 255, 0.035);
+}
+
+/* ─── Layout shell ────────────────────────────────────────────────────── */
+.kit-page-shell {
+  width: 100%;
+  display: grid;
+  place-items: center;
+  padding: 0;
+  position: relative;
+}
+
+.kit-showcase {
+  position: relative;
+  width: min(1200px, 100%);
+  min-height: min(900px, calc(100vh - 64px));
+  display: grid;
+  place-items: center;
+  padding: clamp(28px, 4vw, 40px);
+  border-radius: 32px;
+  background:
+    radial-gradient(circle at top left, rgba(210, 179, 107, 0.1), transparent 34%),
+    radial-gradient(circle at bottom right, rgba(123, 175, 198, 0.1), transparent 32%),
+    linear-gradient(180deg, rgba(29, 25, 21, 0.98), rgba(17, 15, 13, 0.98));
+  border: 1px solid rgba(255, 255, 255, 0.05);
+  box-shadow:
+    inset 0 1px 0 rgba(255, 255, 255, 0.04),
+    0 24px 60px rgba(0, 0, 0, 0.26);
+  overflow: hidden;
+  isolation: isolate;
+
+  /* Subtle warm-paper grid overlay (same as standalone, scoped here) */
+}
+
+.kit-showcase::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  pointer-events: none;
+  background-image:
+    linear-gradient(rgba(210, 179, 107, 0.04) 1px, transparent 1px),
+    linear-gradient(90deg, rgba(210, 179, 107, 0.04) 1px, transparent 1px);
+  background-size: 72px 72px;
+  mask-image: radial-gradient(circle at center, black 35%, transparent 90%);
+  opacity: 0.4;
+  z-index: 0;
+  border-radius: inherit;
+}
+
+/* ─── Ambient glow blobs ─────────────────────────────────────────────── */
+.kit-ambient {
+  position: absolute;
+  width: 32rem;
+  height: 32rem;
+  border-radius: 50%;
+  filter: blur(24px);
+  opacity: 0.48;
+  z-index: 0;
+  pointer-events: none;
+}
+
+.kit-ambient-left {
+  left: -12rem;
+  top: -10rem;
+  background: radial-gradient(circle, rgba(210, 179, 107, 0.24), transparent 66%);
+}
+
+.kit-ambient-right {
+  right: -10rem;
+  bottom: -12rem;
+  background: radial-gradient(circle, rgba(123, 175, 198, 0.2), transparent 68%);
+}
+
+/* ─── Orbit stage ────────────────────────────────────────────────────── */
+.kit-orbit-stage {
+  position: relative;
+  width: min(100%, 1020px);
+  min-height: min(820px, 78vh);
+  display: grid;
+  place-items: center;
+  z-index: 1;
+}
+
+/* ─── Center cluster (bag + text) ────────────────────────────────────── */
+.kit-center-cluster {
+  position: relative;
+  display: grid;
+  justify-items: center;
+  align-content: start;
+  gap: 10px;
+  transform: translateY(18px);
+  z-index: 2;
+}
+
+.kit-center-visual {
+  width: clamp(172px, 22vw, 270px);
+  display: grid;
+  place-items: center;
+  transform: translateY(-18px);
+}
+
+.kit-center-visual img {
+  width: 100%;
+  height: auto;
+  display: block;
+  object-fit: contain;
+  filter: drop-shadow(0 24px 40px rgba(0, 0, 0, 0.34));
+}
+
+/* ─── Hero card (text block) ─────────────────────────────────────────── */
+.kit-hero-card {
+  position: relative;
+  width: var(--kit-card-width);
+  max-width: 100%;
+  padding: 10px 10px 0;
+  text-align: center;
+  color: var(--kit-text);
+}
+
+.kit-eyebrow {
+  margin: 0 0 12px;
+  color: var(--kit-accent);
+  font-size: 0.72rem;
+  font-weight: 600;
+  letter-spacing: 0.32em;
+  text-transform: uppercase;
+  font-family: var(--font-body, "DM Sans", sans-serif);
+}
+
+.kit-title {
+  margin: 0;
+  font-size: clamp(1.7rem, 2.8vw, 2.55rem);
+  line-height: 1.1;
+  letter-spacing: -0.03em;
+  text-shadow: 0 12px 30px rgba(0, 0, 0, 0.28);
+  color: var(--kit-text);
+  font-family: var(--font-display, "Playfair Display", Georgia, serif);
+  font-weight: 600;
+}
+
+.kit-subtitle {
+  margin: 14px 0 0;
+  font-size: clamp(0.8rem, 1.25vw, 0.92rem);
+  color: var(--kit-muted);
+  letter-spacing: 0.24em;
+  text-transform: uppercase;
+  font-family: var(--font-body, "DM Sans", sans-serif);
+}
+
+/* ─── Orbit track (spins) ────────────────────────────────────────────── */
+.kit-orbit-track {
+  position: absolute;
+  inset: 50% auto auto 50%;
+  width: var(--kit-orbit-size);
+  height: var(--kit-orbit-size);
+  transform: translate(-50%, -50%);
+  animation: kit-orbit-spin var(--kit-orbit-duration) linear infinite;
+  will-change: transform;
+}
+
+/* ─── Icon orbit list ────────────────────────────────────────────────── */
+.kit-icon-orbit {
+  position: relative;
+  width: 100%;
+  height: 100%;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+/* ─── Individual orbit items ─────────────────────────────────────────── */
+.kit-orbit-item {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  width: var(--kit-icon-size);
+  height: var(--kit-icon-size);
+  margin: calc(var(--kit-icon-size) / -2);
+  /* --angle set by JS per item */
+  transform: rotate(var(--angle)) translateY(calc(var(--kit-orbit-radius) * -1));
+}
+
+/* ─── Icon shell (counter-rotates to stay upright) ───────────────────── */
+.kit-icon-shell {
+  position: relative;
+  width: 100%;
+  height: 100%;
+  display: grid;
+  place-items: center;
+  padding: 10px;
+  border-radius: 20px;
+  animation: kit-orbit-spin-reverse var(--kit-orbit-duration) linear infinite;
+  transition:
+    transform 220ms ease,
+    filter 220ms ease;
+}
+
+/* Label tooltip below each icon */
+.kit-icon-shell::after {
+  content: attr(data-label);
+  position: absolute;
+  bottom: -28px;
+  left: 50%;
+  transform: translateX(-50%);
+  white-space: nowrap;
+  font-size: 0.68rem;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: rgba(243, 237, 229, 0.42);
+  font-family: var(--font-body, "DM Sans", sans-serif);
+}
+
+@media (min-width: 1025px) {
+  .kit-showcase {
+    padding-top: clamp(54px, 7vw, 88px);
+  }
+
+  .kit-orbit-stage {
+    min-height: min(900px, 82vh);
+  }
+
+  .kit-icon-shell::after {
+    display: none;
+  }
+}
+
+/* Product image inside shell — scale driven by JS spotlight vars */
+.kit-icon-shell img {
+  width: 100%;
+  height: 100%;
+  object-fit: contain;
+  display: block;
+  filter: drop-shadow(0 12px 24px rgba(0, 0, 0, 0.24));
+  transform: scale(calc(var(--icon-scale, 1) * var(--spotlight-scale, 1)));
+  transition: transform 220ms ease, filter 220ms ease;
+}
+
+/* Hover / focus scale boost */
+.kit-orbit-item:hover .kit-icon-shell,
+.kit-orbit-item:focus-within .kit-icon-shell {
+  transform: scale(1.06);
+  filter: drop-shadow(0 0 22px rgba(210, 179, 107, 0.14));
+}
+
+.kit-orbit-item:hover .kit-icon-shell img,
+.kit-orbit-item:focus-within .kit-icon-shell img {
+  transform: scale(calc(var(--icon-scale, 1) * var(--spotlight-scale, 1) * 1.04));
+  filter: drop-shadow(0 12px 24px rgba(210, 179, 107, 0.12));
+}
+
+/* ─── Keyframes (kit-scoped names to avoid collisions) ──────────────── */
+@keyframes kit-orbit-spin {
+  from {
+    transform: translate(-50%, -50%) rotate(0deg);
+  }
+  to {
+    transform: translate(-50%, -50%) rotate(360deg);
+  }
+}
+
+@keyframes kit-orbit-spin-reverse {
+  from {
+    transform: rotate(0deg);
+  }
+  to {
+    transform: rotate(-360deg);
+  }
+}
+
+/* ─── Info row & features list (below orbit) ─────────────────────────── */
+.kit-info-row {
+  width: min(1040px, 100%);
+  display: grid;
+  grid-template-columns: minmax(0, 1.06fr) minmax(290px, 0.94fr);
+  align-items: start;
+  gap: clamp(24px, 4vw, 36px);
+  margin-top: clamp(18px, 4vw, 38px);
+  padding: clamp(22px, 3.2vw, 30px);
+  border: 1px solid rgba(255, 255, 255, 0.05);
+  border-radius: 26px;
+  background:
+    linear-gradient(180deg, rgba(255, 255, 255, 0.035), rgba(255, 255, 255, 0.02)),
+    rgba(12, 11, 10, 0.36);
+  box-shadow: inset 0 1px 0 rgba(255, 255, 255, 0.03);
+  z-index: 2;
+  position: relative;
+}
+
+.kit-info-row span {
+  font-size: 0.78rem;
+  color: var(--kit-muted);
+  letter-spacing: 0.06em;
+  display: flex;
+  align-items: center;
+  gap: 5px;
+  font-family: var(--font-body, "DM Sans", sans-serif);
+}
+
+.kit-features-list {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  justify-content: flex-start;
+  gap: 12px;
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  z-index: 2;
+  position: relative;
+}
+
+.kit-features-list li {
+  width: 100%;
+}
+
+.kit-features-list .service-feature {
+  gap: 12px;
+  font-size: 0.92rem;
+  line-height: 1.65;
+  color: var(--kit-muted);
+  padding: 0;
+  margin: 0;
+}
+
+.kit-features-list .service-feature::before {
+  background: var(--kit-accent);
+  margin-top: 0.72em;
+}
+
+/* ─── CTA wrap ───────────────────────────────────────────────────────── */
+.kit-cta-wrap {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 18px;
+  justify-content: flex-start;
+  margin-top: 0;
+  z-index: 2;
+  position: relative;
+}
+
+.kit-cta-wrap .service-desc {
+  max-width: 30rem;
+  margin-bottom: 0;
+  font-size: 0.97rem;
+  line-height: 1.82;
+}
+
+.kit-cta-wrap .service-cta-btn {
+  margin-top: 0;
+}
+
+.kit-cta-wrap .btn-primary,
+.kit-cta-wrap .btn-ghost {
+  /* inherits from main.css btn styles */
+  font-family: var(--font-body, "DM Sans", sans-serif);
+}
+
+/* ─── Responsive adjustments ─────────────────────────────────────────── */
+@media (max-width: 860px) {
+  .kit-page-shell {
+    --kit-orbit-size: min(92vw, 720px);
+    --kit-orbit-radius: calc(var(--kit-orbit-size) / 2 - 66px);
+    --kit-card-width: min(18rem, 66vw);
+    --kit-icon-size: clamp(62px, 10vw, 84px);
+  }
+
+  .kit-showcase {
+    min-height: auto;
+    padding: 20px;
+  }
+
+  .kit-orbit-stage {
+    min-height: 780px;
+  }
+
+  .kit-info-row {
+    grid-template-columns: 1fr;
+  }
+
+  .kit-cta-wrap {
+    align-items: center;
+    text-align: center;
+  }
+
+  .kit-features-list {
+    align-items: stretch;
+  }
+
+  .kit-center-cluster {
+    transform: translateY(28px);
+  }
+
+  .kit-icon-shell::after {
+    display: none;
+  }
+}
+
+@media (max-width: 640px) {
+  .kit-page-shell {
+    --kit-orbit-size: min(98vw, 560px);
+    --kit-orbit-radius: calc(var(--kit-orbit-size) / 2 - 52px);
+    --kit-card-width: min(15rem, 78vw);
+    --kit-icon-size: clamp(52px, 12vw, 72px);
+  }
+
+  .kit-showcase {
+    border-radius: 24px;
+    padding: 18px 14px 16px;
+  }
+
+  .kit-orbit-stage {
+    min-height: 620px;
+  }
+
+  .kit-center-cluster {
+    transform: translateY(22px);
+    gap: 4px;
+  }
+
+  .kit-center-visual {
+    width: clamp(138px, 34vw, 184px);
+    transform: translateY(-14px);
+  }
+
+  .kit-eyebrow {
+    margin-bottom: 8px;
+    font-size: 0.62rem;
+    letter-spacing: 0.28em;
+  }
+
+  .kit-title {
+    font-size: clamp(1.56rem, 7vw, 2rem);
+    line-height: 1.08;
+  }
+
+  .kit-subtitle {
+    letter-spacing: 0.22em;
+  }
+
+  .kit-info-row {
+    gap: 18px;
+    padding: 18px 16px;
+    border-radius: 20px;
+  }
+
+  .kit-features-list .service-feature {
+    font-size: 0.88rem;
+  }
+
+  .kit-icon-shell::after {
+    display: none;
+  }
+}
+
+/* ─── Reduced motion ─────────────────────────────────────────────────── */
+@media (prefers-reduced-motion: reduce) {
+  .kit-orbit-track,
+  .kit-icon-shell {
+    animation: none;
+  }
+
+  .kit-orbit-item,
+  .kit-icon-shell,
+  .kit-icon-shell img {
+    transition-duration: 0ms;
+  }
+}
