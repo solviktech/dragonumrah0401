@@ -3,9 +3,32 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <meta name="description" content="Dragon Umrah — Makkah-based B2B modular ground support for Umrah operators, travel agencies, and group organizers. Hotel, meal, transport, and custom kit services.">
+  <meta name="description" content="Dragon Umrah — Makkah-based B2B ground support for Umrah operators. Hotel, meals, transport &amp; custom kits — modular, flexible, operator-first.">
   <meta name="robots" content="index, follow">
   <title>Dragon Umrah — B2B Ground Support for Umrah Operators</title>
+
+  <!-- Canonical -->
+  <link rel="canonical" href="https://dragonumrah.com/">
+
+  <!-- Hreflang -->
+  <link rel="alternate" hreflang="x-default" href="https://dragonumrah.com/">
+  <link rel="alternate" hreflang="en" href="https://dragonumrah.com/en/">
+  <link rel="alternate" hreflang="ru" href="https://dragonumrah.com/ru/">
+  <link rel="alternate" hreflang="ms" href="https://dragonumrah.com/ms/">
+  <link rel="alternate" hreflang="id" href="https://dragonumrah.com/id/">
+  <link rel="alternate" hreflang="tr" href="https://dragonumrah.com/tr/">
+
+  <!-- Open Graph -->
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Dragon Umrah — B2B Ground Support for Umrah Operators">
+  <meta property="og:description" content="Makkah-based B2B ground support for Umrah operators. Hotel, meals, transport &amp; custom pilgrim kits — modular and flexible.">
+  <meta property="og:image" content="https://dragonumrah.com/assets/images/logo.PNG">
+  <meta property="og:url" content="https://dragonumrah.com/">
+  <meta property="og:site_name" content="Dragon Umrah">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Dragon Umrah — B2B Ground Support for Umrah Operators">
+  <meta name="twitter:description" content="Makkah-based B2B ground support for Umrah operators. Hotel, meals, transport &amp; custom pilgrim kits.">
+  <meta name="twitter:image" content="https://dragonumrah.com/assets/images/logo.PNG">
 
   <!-- Preconnect -->
   <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -28,7 +51,7 @@
     <div class="lang-modal-logo" aria-hidden="true">
       <img src="assets/images/logo.PNG" alt="Dragon Umrah">
     </div>
-    <h2 id="lang-modal-heading" data-i18n="modal_lang_title">Choose Your Language</h2>
+    <p id="lang-modal-heading" class="lang-modal-title" data-i18n="modal_lang_title">Choose Your Language</p>
     <p data-i18n="modal_lang_subtitle">Select a language to continue</p>
     <div class="lang-options" role="list">
       <!-- Populated by JS -->
@@ -1241,5 +1264,158 @@
 ══════════════════════════════════════════════════════════ -->
 <script src="assets/js/translations.js"></script>
 <script src="assets/js/main.js"></script>
+
+<!-- ══════════════════════════════════════════════════════════
+     JSON-LD STRUCTURED DATA
+══════════════════════════════════════════════════════════ -->
+
+<!-- Schema 1: WebSite + LocalBusiness -->
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "WebSite",
+      "@id": "https://dragonumrah.com/#website",
+      "url": "https://dragonumrah.com/",
+      "name": "Dragon Umrah",
+      "description": "B2B modular ground support for Umrah operators in Makkah",
+      "inLanguage": ["en", "ru", "ms", "id", "tr"]
+    },
+    {
+      "@type": "LocalBusiness",
+      "@id": "https://dragonumrah.com/#organization",
+      "name": "Dragon Umrah",
+      "url": "https://dragonumrah.com/",
+      "logo": {
+        "@type": "ImageObject",
+        "url": "https://dragonumrah.com/assets/images/logo.PNG"
+      },
+      "description": "Makkah-based B2B ground support provider for Umrah operators, travel agencies, and group organizers. Services: hotel coordination, meal support, transport, and custom pilgrim kits.",
+      "address": {
+        "@type": "PostalAddress",
+        "addressLocality": "Makkah",
+        "addressRegion": "Makkah Province",
+        "addressCountry": "SA"
+      },
+      "areaServed": {
+        "@type": "City",
+        "name": "Makkah"
+      },
+      "hasOfferCatalog": {
+        "@type": "OfferCatalog",
+        "name": "Umrah Ground Support Services",
+        "itemListElement": [
+          {
+            "@type": "Offer",
+            "itemOffered": {
+              "@type": "Service",
+              "name": "Hotel Coordination in Makkah",
+              "description": "Group hotel arrangements for Umrah operators — economy to premium, near Masjid al-Haram."
+            }
+          },
+          {
+            "@type": "Offer",
+            "itemOffered": {
+              "@type": "Service",
+              "name": "Meal Coordination",
+              "description": "Group meal support from restaurant partnerships to central kitchen — scalable from 20 to 2,000+ pilgrims."
+            }
+          },
+          {
+            "@type": "Offer",
+            "itemOffered": {
+              "@type": "Service",
+              "name": "Transport Coordination",
+              "description": "Airport transfers, Makkah-Madinah intercity, and local group movement support."
+            }
+          },
+          {
+            "@type": "Offer",
+            "itemOffered": {
+              "@type": "Service",
+              "name": "Custom Pilgrim Kits",
+              "description": "Branded Umrah kits with logo customization — local Jeddah preparation or bulk China sourcing."
+            }
+          }
+        ]
+      },
+      "contactPoint": {
+        "@type": "ContactPoint",
+        "contactType": "sales",
+        "availableLanguage": ["English", "Russian", "Malay", "Indonesian", "Turkish"]
+      },
+      "sameAs": []
+    }
+  ]
+}
+</script>
+
+<!-- Schema 2: FAQPage -->
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "mainEntity": [
+    {
+      "@type": "Question",
+      "name": "Are you a travel agency that sells Umrah packages?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "No. Dragon Umrah does not sell Umrah packages to individual pilgrims. We are a Makkah-based ground support provider that works behind the scenes with Umrah operators, travel agencies, and group organizers."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Can I use just one service rather than everything?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Yes, absolutely. Our services are fully modular. You can engage us for hotel coordination only, meals only, transport only, or pilgrim kits only."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Who are your typical clients?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Our clients are Umrah operators, licensed travel agencies, private group organizers, community-led Umrah groups, and on-the-ground coordinators."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "How flexible is the coordination?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Quite flexible. We are accustomed to working with different group sizes, timelines, and custom requirements."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Can you handle last-minute changes or emergencies?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Yes. Being based in Makkah means we can respond in real time. Our team is on the ground and available to handle changes, delays, and unexpected needs."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Can working with you help reduce our ground operation costs?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "In most cases, yes. Our local relationships allow us to access rates and coordination efficiency that individual operators often cannot match independently."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "How do I get started?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "The easiest way is to contact us via WhatsApp or fill in the inquiry form. Tell us about your group size, travel dates, and services you are interested in."
+      }
+    }
+  ]
+}
+</script>
+
 </body>
 </html>

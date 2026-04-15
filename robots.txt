@@ -1,0 +1,5 @@
+User-agent: *
+Allow: /
+Disallow: /umrah-travel-kit-module/
+
+Sitemap: https://dragonumrah.com/sitemap.xml

@@ -1,0 +1,1423 @@
+<!DOCTYPE html>
+<html lang="tr" dir="ltr">
+<head>
+  <!-- Force language for this subdirectory -->
+  <script>localStorage.setItem('du_lang', 'tr');</script>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Dragon Umrah — Mekke merkezli B2B Umre zemin desteği. Otel, yemek, ulaşım ve hac kitleri — modüler, esnek, operatör odaklı.">
+  <meta name="robots" content="index, follow">
+  <title>Dragon Umrah — Umre Operatörleri için B2B Zemin Desteği</title>
+
+  <!-- Canonical -->
+  <link rel="canonical" href="https://dragonumrah.com/tr/">
+
+  <!-- Hreflang -->
+  <link rel="alternate" hreflang="x-default" href="https://dragonumrah.com/">
+  <link rel="alternate" hreflang="en" href="https://dragonumrah.com/en/">
+  <link rel="alternate" hreflang="ru" href="https://dragonumrah.com/ru/">
+  <link rel="alternate" hreflang="ms" href="https://dragonumrah.com/ms/">
+  <link rel="alternate" hreflang="id" href="https://dragonumrah.com/id/">
+  <link rel="alternate" hreflang="tr" href="https://dragonumrah.com/tr/">
+
+  <!-- Open Graph -->
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Dragon Umrah — Umre Operatörleri için B2B Zemin Desteği">
+  <meta property="og:description" content="Mekke merkezli B2B Umre zemin desteği. Otel, yemek, ulaşım ve hac kitleri — modüler ve esnek.">
+  <meta property="og:image" content="https://dragonumrah.com/assets/images/logo.PNG">
+  <meta property="og:url" content="https://dragonumrah.com/tr/">
+  <meta property="og:site_name" content="Dragon Umrah">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Dragon Umrah — Umre Operatörleri için B2B Zemin Desteği">
+  <meta name="twitter:description" content="Makkah-based B2B ground support for Umrah operators. Hotel, meals, transport &amp; custom pilgrim kits.">
+  <meta name="twitter:image" content="https://dragonumrah.com/assets/images/logo.PNG">
+
+  <!-- Preconnect -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+  <!-- Favicon -->
+  <link rel="icon" href="../assets/images/logo.PNG" type="image/png">
+
+  <!-- CSS -->
+  <link rel="stylesheet" href="../assets/css/main.css">
+  <link rel="stylesheet" href="../assets/css/kit-orbit.css">
+</head>
+<body>
+
+<!-- ══════════════════════════════════════════════════════════
+     LANGUAGE SELECTION MODAL
+══════════════════════════════════════════════════════════ -->
+<div id="lang-modal-overlay" class="hidden" role="dialog" aria-modal="true" aria-labelledby="lang-modal-heading">
+  <div class="lang-modal">
+    <div class="lang-modal-logo" aria-hidden="true">
+      <img src="../assets/images/logo.PNG" alt="Dragon Umrah">
+    </div>
+    <p id="lang-modal-heading" class="lang-modal-title" data-i18n="modal_lang_title">Choose Your Language</p>
+    <p data-i18n="modal_lang_subtitle">Select a language to continue</p>
+    <div class="lang-options" role="list">
+      <!-- Populated by JS -->
+    </div>
+  </div>
+</div>
+
+
+<!-- ══════════════════════════════════════════════════════════
+     NAVIGATION
+══════════════════════════════════════════════════════════ -->
+<nav id="nav" role="navigation" aria-label="Main navigation">
+  <div class="container nav-inner">
+
+    <!-- Logo -->
+    <a href="#hero" class="nav-logo" aria-label="Dragon Umrah — Home">
+      <img src="../assets/images/logo-white.png" alt="Dragon Umrah logo">
+      <span class="nav-logo-text">Dragon Umrah</span>
+    </a>
+
+    <!-- Desktop Links -->
+    <ul class="nav-links" role="list">
+      <li><a href="#services" data-i18n="nav_services">Services</a></li>
+      <li><a href="#workflow" data-i18n="nav_workflow">How We Work</a></li>
+      <li><a href="#gallery" data-i18n="nav_gallery">Gallery</a></li>
+      <li><a href="#contact" data-i18n="nav_contact">Contact</a></li>
+      <li><a href="#faq" data-i18n="nav_faq">FAQ</a></li>
+    </ul>
+
+    <!-- Right Controls -->
+    <div class="nav-right">
+      <!-- Language Switcher -->
+      <div class="lang-switcher" aria-label="Language switcher">
+        <button id="lang-switcher-btn" class="lang-switcher-btn" aria-haspopup="listbox" aria-expanded="false">
+          <span>🇬🇧</span><span>English</span>
+          <svg viewBox="0 0 12 8" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M1 1l5 5 5-5"/></svg>
+        </button>
+        <div id="lang-dropdown" class="lang-dropdown" role="listbox">
+          <div class="lang-dropdown-item active" data-lang="en" role="option">🇬🇧 English</div>
+          <div class="lang-dropdown-item" data-lang="ru" role="option">🇷🇺 Русский</div>
+          <div class="lang-dropdown-item" data-lang="ms" role="option">🇲🇾 Bahasa Melayu</div>
+          <div class="lang-dropdown-item" data-lang="id" role="option">🇮🇩 Bahasa Indonesia</div>
+          <div class="lang-dropdown-item" data-lang="tr" role="option">🇹🇷 Türkçe</div>
+        </div>
+      </div>
+
+      <!-- WhatsApp CTA -->
+      <a href="#" data-whatsapp="Hello, I would like to inquire about Dragon Umrah ground support services." class="nav-whatsapp-btn" aria-label="Contact via WhatsApp">
+        <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413Z"/></svg>
+        <span data-i18n="nav_whatsapp">WhatsApp Us</span>
+      </a>
+
+      <!-- Mobile Toggle -->
+      <button id="nav-toggle" class="nav-toggle" aria-label="Toggle menu" aria-expanded="false">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </div>
+
+  <!-- Mobile Menu -->
+  <div id="nav-mobile" class="nav-mobile" role="menu">
+    <a href="#services" data-i18n="nav_services" role="menuitem">Services</a>
+    <a href="#workflow" data-i18n="nav_workflow" role="menuitem">How We Work</a>
+    <a href="#gallery" data-i18n="nav_gallery" role="menuitem">Gallery</a>
+    <a href="#contact" data-i18n="nav_contact" role="menuitem">Contact</a>
+    <a href="#faq" data-i18n="nav_faq" role="menuitem">FAQ</a>
+    <a href="#" data-whatsapp="" class="nav-mobile-cta" role="menuitem">
+      <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413Z"/></svg>
+      <span data-i18n="nav_whatsapp">WhatsApp Us</span>
+    </a>
+  </div>
+</nav>
+
+
+<!-- ══════════════════════════════════════════════════════════
+     1. HERO SECTION
+══════════════════════════════════════════════════════════ -->
+<section id="hero" aria-labelledby="hero-heading">
+  <!-- Video Background -->
+  <div class="hero-video-bg" aria-hidden="true">
+    <video autoplay muted loop playsinline webkit-playsinline preload="metadata">
+      <source src="../assets/videos/dragonumrah-hero-background.mp4" type="video/mp4">
+    </video>
+  </div>
+
+  <div class="container">
+    <div class="hero-content">
+      <span class="eyebrow" data-i18n="hero_eyebrow">Makkah-Based · B2B Ground Support</span>
+      <h1 id="hero-heading" class="hero-title" data-i18n="hero_title">Your Pilgrims Arrive.<br>We Handle the Ground.</h1>
+      <p class="hero-subtitle" data-i18n="hero_subtitle">Modular Umrah ground support for operators, travel agencies, and group organizers. Hotel coordination, meals, transport, and custom kits — built around your workflow.</p>
+      <div class="hero-ctas">
+        <button class="btn-primary" data-modal-open="modal-contact" aria-label="Request support">
+          <span data-i18n="hero_cta_primary">Request Support</span>
+        </button>
+        <a href="#" data-whatsapp="Hello Dragon Umrah, I'd like to discuss ground support for my Umrah group." class="btn-whatsapp" aria-label="Contact via WhatsApp">
+          <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413Z"/></svg>
+          <span data-i18n="hero_cta_whatsapp">Chat on WhatsApp</span>
+        </a>
+      </div>
+    </div>
+  </div>
+
+  <div class="hero-scroll" aria-hidden="true">
+    <div class="hero-scroll-line"></div>
+  </div>
+</section>
+
+
+<!-- ══════════════════════════════════════════════════════════
+     2. SERVICES SECTION
+══════════════════════════════════════════════════════════ -->
+<section id="services" aria-labelledby="services-heading">
+  <div class="container">
+    <div class="services-intro reveal">
+      <span class="eyebrow" data-i18n="services_eyebrow">What We Offer</span>
+      <h2 id="services-heading" class="section-title" data-i18n="services_title">Ground Services, <em>Your Way</em></h2>
+      <p class="section-subtitle" data-i18n="services_subtitle">Choose one service or all four. We don't bundle — we support your existing workflow with what you actually need.</p>
+    </div>
+
+    <div class="services-stack">
+
+      <!-- ── Service 1: Hotel ── -->
+      <article class="service-module" id="service-hotel" aria-labelledby="hotel-title">
+        <div class="service-module-header">
+          <div class="service-module-header-left">
+            <div class="service-icon-badge" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M3 9l9-7 9 7v11a2 2 0 01-2 2H5a2 2 0 01-2-2z"/><polyline points="9,22 9,12 15,12 15,22"/></svg>
+            </div>
+            <div>
+              <span class="service-module-label" data-i18n="service_hotel_label">Hotel Support</span>
+              <div class="service-module-name" id="hotel-title" data-i18n="service_hotel_title">Hotel Coordination in Makkah</div>
+            </div>
+          </div>
+        </div>
+        <div class="service-module-body" id="hotel-body" role="region">
+          <div class="service-body-inner">
+            <div class="service-left">
+              <p class="service-desc" data-i18n="service_hotel_desc">We coordinate group hotel arrangements for Umrah operators and agencies — from economy blocks to high-end stays near the Haram. You bring the group; we manage the ground coordination.</p>
+              <ul class="service-features" aria-label="Hotel service features">
+                <li class="service-feature" data-i18n="service_hotel_f1">Group block bookings at competitive rates</li>
+                <li class="service-feature" data-i18n="service_hotel_f2">Higher-grade options close to Masjid al-Haram</li>
+                <li class="service-feature" data-i18n="service_hotel_f3">Early check-in / late check-out support</li>
+                <li class="service-feature" data-i18n="service_hotel_f4">Coordination for multi-hotel itineraries</li>
+                <li class="service-feature" data-i18n="service_hotel_f5">Private and VIP accommodation arrangements</li>
+              </ul>
+              <button class="service-cta-btn" data-modal-open="modal-hotel" aria-label="Request hotel support">
+                <span data-i18n="service_hotel_cta">Request Hotel Support</span>
+                <svg width="14" height="14" viewBox="0 0 14 14" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M1 7h12M7 1l6 6-6 6"/></svg>
+              </button>
+            </div>
+            <div class="service-images service-images--hotel" aria-label="Hotel photos">
+              <div class="service-img-slot service-img-slot--hotel">
+                <img src="../assets/images/hotel-economy-near-haram-compatible.jpg" alt="Economy group hotel near Haram" loading="lazy">
+                <div class="image-center-cta">
+                  <a class="cta-overlay-btn cta-overlay-btn--map" href="https://maps.app.goo.gl/Ftb3eYdCnnLVuxTYA?g_st=ic" target="_blank" rel="noopener noreferrer" aria-label="View hotel location on map">
+                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 21s-6-5.4-6-11a6 6 0 1 1 12 0c0 5.6-6 11-6 11Z"/><circle cx="12" cy="10" r="2.2"/></svg>
+                    <span>View Location</span>
+                  </a>
+                </div>
+              </div>
+              <div class="service-img-slot service-img-slot--hotel">
+                <img src="../assets/images/Premium%20hotel%20close%20to%20Masjid%20al-Haram.PNG" alt="Premium hotel close to Masjid al-Haram" loading="lazy">
+              </div>
+            </div>
+          </div>
+        </div>
+      </article>
+
+      <!-- ── Service 2: Meal ── -->
+      <article class="service-module" id="service-meal" aria-labelledby="meal-title">
+        <div class="service-module-header">
+          <div class="service-module-header-left">
+            <div class="service-icon-badge" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M18 8h1a4 4 0 010 8h-1"/><path d="M2 8h16v9a4 4 0 01-4 4H6a4 4 0 01-4-4V8z"/><line x1="6" y1="1" x2="6" y2="4"/><line x1="10" y1="1" x2="10" y2="4"/><line x1="14" y1="1" x2="14" y2="4"/></svg>
+            </div>
+            <div>
+              <span class="service-module-label" data-i18n="service_meal_label">Meal Coordination</span>
+              <div class="service-module-name" id="meal-title" data-i18n="service_meal_title">Reliable Meal Support at Scale</div>
+            </div>
+          </div>
+        </div>
+        <div class="service-module-body" id="meal-body" role="region">
+          <div class="service-body-inner">
+            <div class="service-left">
+              <p class="service-desc" data-i18n="service_meal_desc">From restaurant partnerships to our central kitchen operation — we provide consistent, quality meal coordination for Umrah groups of any size. Custom timing, dietary preferences, and flexible delivery.</p>
+              <ul class="service-features" aria-label="Meal service features">
+                <li class="service-feature" data-i18n="service_meal_f1">Group restaurant service at partner venues</li>
+                <li class="service-feature" data-i18n="service_meal_f2">Central kitchen: buffet, packed, and custom meals</li>
+                <li class="service-feature" data-i18n="service_meal_f3">Flexible scheduling around your group's itinerary</li>
+                <li class="service-feature" data-i18n="service_meal_f4">Halal-certified, locally coordinated sourcing</li>
+                <li class="service-feature" data-i18n="service_meal_f5">Scalable from 20 to 2,000+ pilgrims</li>
+              </ul>
+              <button class="service-cta-btn" data-modal-open="modal-meal" aria-label="Request meal support">
+                <span data-i18n="service_meal_cta">Request Meal Support</span>
+                <svg width="14" height="14" viewBox="0 0 14 14" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M1 7h12M7 1l6 6-6 6"/></svg>
+              </button>
+            </div>
+            <div class="service-images" aria-label="Meal service photos">
+              <div class="service-img-slot service-img-slot--meal-primary">
+                <img src="../assets/images/dragonumrah-meal-dining.jpg" alt="Dragon Umrah partner restaurant near Clock Tower" loading="lazy">
+                <div class="image-center-cta">
+                  <a class="cta-overlay-btn cta-overlay-btn--map" href="https://maps.app.goo.gl/DMy8jqgBBWASDkkQ6?g_st=ic" target="_blank" rel="noopener noreferrer" aria-label="View restaurant location on map">
+                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 21s-6-5.4-6-11a6 6 0 1 1 12 0c0 5.6-6 11-6 11Z"/><circle cx="12" cy="10" r="2.2"/></svg>
+                    <span>View Location</span>
+                  </a>
+                </div>
+              </div>
+              <div class="service-img-slot">
+                <img src="../assets/images/Central%20kitchen%20meal%20production%20makkah.jpg" alt="Central kitchen meal production" loading="lazy">
+                <div class="image-center-cta">
+                  <a class="cta-overlay-btn cta-overlay-btn--formal" href="https://www.elitehorizonksa.com" target="_blank" rel="noopener noreferrer" aria-label="Learn more about Elite Horizon Catering">
+                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M14 3h7v7"/><path d="M10 14 21 3"/><path d="M21 14v5a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h5"/></svg>
+                    <span>Learn More</span>
+                  </a>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </article>
+
+      <!-- ── Service 3: Transport ── -->
+      <article class="service-module" id="service-transport" aria-labelledby="transport-title">
+        <div class="service-module-header">
+          <div class="service-module-header-left">
+            <div class="service-icon-badge" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><rect x="1" y="3" width="15" height="13" rx="2"/><polygon points="16,8 20,8 23,11 23,16 16,16 16,8"/><circle cx="5.5" cy="18.5" r="2.5"/><circle cx="18.5" cy="18.5" r="2.5"/></svg>
+            </div>
+            <div>
+              <span class="service-module-label" data-i18n="service_transport_label">Transport Support</span>
+              <div class="service-module-name" id="transport-title" data-i18n="service_transport_title">Simple, Local Transport Coordination</div>
+            </div>
+          </div>
+        </div>
+        <div class="service-module-body" id="transport-body" role="region">
+          <div class="service-body-inner">
+            <div class="service-left">
+              <p class="service-desc" data-i18n="service_transport_desc">When your group needs local mobility, we coordinate practical transport support through trusted local partners — airport arrivals, inter-city transfers, and site-to-site movement as needed.</p>
+              <ul class="service-features" aria-label="Transport service features">
+                <li class="service-feature" data-i18n="service_transport_f1">Airport arrival and departure transfers</li>
+                <li class="service-feature" data-i18n="service_transport_f2">Makkah–Madinah intercity coordination</li>
+                <li class="service-feature" data-i18n="service_transport_f3">Local group movement support</li>
+                <li class="service-feature" data-i18n="service_transport_f4">Coordination for rituals and site visits</li>
+              </ul>
+              <button class="service-cta-btn" data-modal-open="modal-transport" aria-label="Request transport support">
+                <span data-i18n="service_transport_cta">Request Transport Support</span>
+                <svg width="14" height="14" viewBox="0 0 14 14" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M1 7h12M7 1l6 6-6 6"/></svg>
+              </button>
+            </div>
+            <div class="service-images service-images-single" aria-label="Transport service photo">
+              <div class="service-img-slot">
+                <img src="../assets/images/transport-support.jpg" alt="Simple, Local Transport Coordination" loading="lazy">
+              </div>
+            </div>
+          </div>
+        </div>
+      </article>
+
+      <!-- ── Service 4: Pilgrim Kits ── -->
+      <article class="service-module" id="service-kits" aria-labelledby="kits-title">
+        <div class="service-module-header">
+          <div class="service-module-header-left">
+            <div class="service-icon-badge" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M6 2L3 6v14a2 2 0 002 2h14a2 2 0 002-2V6l-3-4z"/><line x1="3" y1="6" x2="21" y2="6"/><path d="M16 10a4 4 0 01-8 0"/></svg>
+            </div>
+            <div>
+              <span class="service-module-label" data-i18n="service_kits_label">Pilgrim Kits</span>
+              <div class="service-module-name" id="kits-title" data-i18n="service_kits_title">Custom Pilgrim Kits &amp; Traveler Essentials</div>
+            </div>
+          </div>
+        </div>
+        <div class="service-module-body" id="kits-body" role="region">
+          <div class="kits-showcase-wrapper">
+
+            <!-- Orbit showcase (kit module) -->
+            <div class="kit-page-shell">
+              <section class="kit-showcase" aria-label="Umrah travel kit showcase">
+                <div class="kit-ambient kit-ambient-left" aria-hidden="true"></div>
+                <div class="kit-ambient kit-ambient-right" aria-hidden="true"></div>
+
+                <div class="kit-orbit-stage">
+                  <div class="kit-center-cluster">
+                    <div class="kit-center-visual" aria-hidden="true">
+                      <img src="../assets/images/drawstring-bag.png" alt="Dragon Umrah branded drawstring bag">
+                    </div>
+                    <div class="kit-hero-card">
+                      <p class="kit-eyebrow" data-i18n="service_kits_label">Pilgrim Kits</p>
+                      <h3 class="kit-title" data-i18n="service_kits_title">Custom Pilgrim Kits &amp; Traveler Essentials</h3>
+                      <p class="kit-subtitle">Customized Logo</p>
+                    </div>
+                  </div>
+
+                  <div class="kit-orbit-track" aria-hidden="true">
+                    <ul class="kit-icon-orbit" id="kit-icon-orbit"></ul>
+                  </div>
+                </div>
+
+                <!-- Features & CTA below orbit -->
+                <div class="kit-info-row">
+                  <ul class="kit-features-list" aria-label="Pilgrim kit features">
+                    <li class="service-feature" data-i18n="service_kits_f1">Custom logo printing on drawstring bags and items</li>
+                    <li class="service-feature" data-i18n="service_kits_f2">Curated essentials: prayer mat, towel, pillow and more</li>
+                    <li class="service-feature" data-i18n="service_kits_f3">Local Jeddah preparation for smaller batches</li>
+                    <li class="service-feature" data-i18n="service_kits_f4">China bulk sourcing for cost-effective larger orders</li>
+                    <li class="service-feature" data-i18n="service_kits_f5">Design-driven, differentiated from generic kits</li>
+                  </ul>
+                  <div class="kit-cta-wrap">
+                    <p class="service-desc" data-i18n="service_kits_desc">Branded, practical Umrah kits that reflect your agency's identity. Logo customization, quality-controlled sourcing, and local preparation available.</p>
+                    <button class="service-cta-btn" data-modal-open="modal-kits" aria-label="Request kit quote">
+                      <span data-i18n="service_kits_cta">Request Custom Kit Quote</span>
+                      <svg width="14" height="14" viewBox="0 0 14 14" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M1 7h12M7 1l6 6-6 6"/></svg>
+                    </button>
+                  </div>
+                </div>
+              </section>
+            </div>
+
+          </div>
+        </div>
+      </article>
+
+    </div><!-- /services-stack -->
+  </div>
+</section>
+
+
+<!-- ══════════════════════════════════════════════════════════
+     3. WORKFLOW SECTION
+══════════════════════════════════════════════════════════ -->
+<section id="workflow" aria-labelledby="workflow-heading">
+  <div class="container">
+    <div class="section-header text-center reveal">
+      <span class="eyebrow" data-i18n="workflow_eyebrow">Our Process</span>
+      <h2 id="workflow-heading" class="section-title" data-i18n="workflow_title">Straightforward from First Contact to Final Delivery</h2>
+      <p class="section-subtitle" data-i18n="workflow_subtitle">We keep coordination simple so you can focus on your pilgrims.</p>
+      <div class="section-divider" aria-hidden="true"></div>
+    </div>
+
+    <div class="workflow-steps" role="list">
+      <div class="workflow-step" role="listitem">
+        <div class="workflow-number" aria-hidden="true">01</div>
+        <h3 class="workflow-step-title" data-i18n="workflow_s1_title">Inquiry</h3>
+        <p class="workflow-step-desc" data-i18n="workflow_s1_desc">Reach out via WhatsApp or our contact form. Tell us about your group size, dates, and which services you need.</p>
+      </div>
+      <div class="workflow-step" role="listitem">
+        <div class="workflow-number" aria-hidden="true">02</div>
+        <h3 class="workflow-step-title" data-i18n="workflow_s2_title">Needs Review</h3>
+        <p class="workflow-step-desc" data-i18n="workflow_s2_desc">We review your requirements and come back with a clear, honest assessment — no pressure, no unnecessary upselling.</p>
+      </div>
+      <div class="workflow-step" role="listitem">
+        <div class="workflow-number" aria-hidden="true">03</div>
+        <h3 class="workflow-step-title" data-i18n="workflow_s3_title">Planning &amp; Coordination</h3>
+        <p class="workflow-step-desc" data-i18n="workflow_s3_desc">Once aligned, we handle the ground coordination — hotels, meals, transport, kits — tailored to your schedule.</p>
+      </div>
+      <div class="workflow-step" role="listitem">
+        <div class="workflow-number" aria-hidden="true">04</div>
+        <h3 class="workflow-step-title" data-i18n="workflow_s4_title">Execution &amp; Delivery</h3>
+        <p class="workflow-step-desc" data-i18n="workflow_s4_desc">On the ground in Makkah, we ensure your services run as planned. Our local team manages the details.</p>
+      </div>
+      <div class="workflow-step" role="listitem">
+        <div class="workflow-number" aria-hidden="true">05</div>
+        <h3 class="workflow-step-title" data-i18n="workflow_s5_title">Follow-Up Support</h3>
+        <p class="workflow-step-desc" data-i18n="workflow_s5_desc">After your group's arrival, we stay available for adjustments, issues, and any last-minute needs.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+
+<!-- ══════════════════════════════════════════════════════════
+     4. TRUST SECTION
+══════════════════════════════════════════════════════════ -->
+<section id="trust" aria-labelledby="trust-heading">
+  <div class="container">
+    <div class="section-header reveal">
+      <span class="eyebrow" data-i18n="trust_eyebrow">Why Operators Choose Us</span>
+      <h2 id="trust-heading" class="section-title" data-i18n="trust_title">Built for the People Running Umrah Operations</h2>
+      <p class="section-subtitle" data-i18n="trust_subtitle">We're not a travel agency. We're the team that supports your operations on the ground in Makkah — quietly, reliably, and flexibly.</p>
+    </div>
+
+    <div class="trust-grid" role="list">
+      <div class="trust-card" role="listitem">
+        <svg class="trust-card-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/></svg>
+        <h3 class="trust-card-title" data-i18n="trust_t1_title">We Don't Sell Packages</h3>
+        <p class="trust-card-desc" data-i18n="trust_t1_desc">Dragon Umrah doesn't compete with operators. We don't sell full Umrah packages to end pilgrims. We exist to support the people who do.</p>
+      </div>
+      <div class="trust-card" role="listitem">
+        <svg class="trust-card-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="3" width="7" height="7"/><rect x="14" y="3" width="7" height="7"/><rect x="14" y="14" width="7" height="7"/><rect x="3" y="14" width="7" height="7"/></svg>
+        <h3 class="trust-card-title" data-i18n="trust_t2_title">Modular by Design</h3>
+        <p class="trust-card-desc" data-i18n="trust_t2_desc">Use one service or four. Our support is built around your workflow, not the other way around.</p>
+      </div>
+      <div class="trust-card" role="listitem">
+        <svg class="trust-card-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0118 0z"/><circle cx="12" cy="10" r="3"/></svg>
+        <h3 class="trust-card-title" data-i18n="trust_t3_title">Based in Makkah</h3>
+        <p class="trust-card-desc" data-i18n="trust_t3_desc">Our team is on the ground in Makkah. Local presence means faster response, real-time coordination, and genuine accountability.</p>
+      </div>
+      <div class="trust-card" role="listitem">
+        <svg class="trust-card-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="3"/><path d="M12 1v3M12 20v3M4.22 4.22l2.12 2.12M17.66 17.66l2.12 2.12M1 12h3M20 12h3M4.22 19.78l2.12-2.12M17.66 6.34l2.12-2.12"/></svg>
+        <h3 class="trust-card-title" data-i18n="trust_t4_title">Operator-First Thinking</h3>
+        <p class="trust-card-desc" data-i18n="trust_t4_desc">We understand Umrah operations from the inside. Our coordination is designed to fit your existing systems, not disrupt them.</p>
+      </div>
+      <div class="trust-card" role="listitem">
+        <svg class="trust-card-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M17 21v-2a4 4 0 00-4-4H5a4 4 0 00-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M23 21v-2a4 4 0 00-3-3.87"/><path d="M16 3.13a4 4 0 010 7.75"/></svg>
+        <h3 class="trust-card-title" data-i18n="trust_t5_title">Reliable Local Network</h3>
+        <p class="trust-card-desc" data-i18n="trust_t5_desc">Years of relationships with hotels, restaurants, kitchens, and transport providers in Makkah and surrounding areas.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+
+<!-- ══════════════════════════════════════════════════════════
+     5. GALLERY SECTION
+══════════════════════════════════════════════════════════ -->
+<section id="gallery" aria-labelledby="gallery-heading">
+  <div class="container">
+    <div class="section-header text-center reveal">
+      <span class="eyebrow" data-i18n="gallery_eyebrow">Our Work</span>
+      <h2 id="gallery-heading" class="section-title" data-i18n="gallery_title">On the Ground in Makkah</h2>
+      <p class="section-subtitle" data-i18n="gallery_subtitle">A glimpse into our operations — hotels, meals, kits, and environment.</p>
+    </div>
+
+    <div class="gallery-carousel-wrap">
+      <div class="gallery-carousel" aria-label="Gallery carousel">
+        <div class="gallery-slide">
+          <img src="../assets/images/makkah%20hotel-gallery-01.PNG" alt="Makkah hotel gallery 01" loading="lazy">
+        </div>
+        <div class="gallery-slide">
+          <img src="../assets/images/makkah%20hotel-gallery-02.PNG" alt="Makkah hotel gallery 02" loading="lazy">
+        </div>
+        <div class="gallery-slide">
+          <img src="../assets/images/makkah%20hotel-gallery-03.PNG" alt="Makkah hotel gallery 03" loading="lazy">
+        </div>
+        <div class="gallery-slide">
+          <img src="../assets/images/makkah%20hotel-gallery-04.PNG" alt="Makkah hotel gallery 04" loading="lazy">
+        </div>
+        <div class="gallery-slide">
+          <img src="../assets/images/makkah%20hotel-gallery-05.PNG" alt="Makkah hotel gallery 05" loading="lazy">
+        </div>
+        <div class="gallery-slide">
+          <img src="../assets/images/makkah%20hotel-gallery-06.PNG" alt="Makkah hotel gallery 06" loading="lazy">
+        </div>
+        <div class="gallery-slide">
+          <img src="../assets/images/makkah%20hotel-gallery-07.PNG" alt="Makkah hotel gallery 07" loading="lazy">
+        </div>
+        <div class="gallery-slide">
+          <img src="../assets/images/Central%20kitchen%20makkah-gallery-01.jpg" alt="Central kitchen makkah gallery 01" loading="lazy">
+        </div>
+        <div class="gallery-slide">
+          <img src="../assets/images/Central%20kitchen%20makkah-gallery-02.jpg" alt="Central kitchen makkah gallery 02" loading="lazy">
+        </div>
+        <div class="gallery-slide">
+          <img src="../assets/images/Central%20kitchen%20makkah-gallery-03.jpg" alt="Central kitchen makkah gallery 03" loading="lazy">
+        </div>
+        <div class="gallery-slide">
+          <img src="../assets/images/Central%20kitchen%20makkah-gallery-04.jpg" alt="Central kitchen makkah gallery 04" loading="lazy">
+        </div>
+        <div class="gallery-slide">
+          <img src="../assets/images/Central%20kitchen%20makkah-gallery-05.jpg" alt="Central kitchen makkah gallery 05" loading="lazy">
+        </div>
+      </div>
+
+      <div class="gallery-controls">
+        <div class="gallery-dots" role="tablist" aria-label="Gallery navigation">
+          <div class="gallery-dot active" role="tab" aria-selected="true" tabindex="0"></div>
+          <div class="gallery-dot" role="tab" tabindex="0"></div>
+          <div class="gallery-dot" role="tab" tabindex="0"></div>
+          <div class="gallery-dot" role="tab" tabindex="0"></div>
+          <div class="gallery-dot" role="tab" tabindex="0"></div>
+          <div class="gallery-dot" role="tab" tabindex="0"></div>
+          <div class="gallery-dot" role="tab" tabindex="0"></div>
+          <div class="gallery-dot" role="tab" tabindex="0"></div>
+          <div class="gallery-dot" role="tab" tabindex="0"></div>
+          <div class="gallery-dot" role="tab" tabindex="0"></div>
+          <div class="gallery-dot" role="tab" tabindex="0"></div>
+          <div class="gallery-dot" role="tab" tabindex="0"></div>
+        </div>
+        <div class="gallery-arrows">
+          <button id="gallery-prev" class="gallery-arrow" aria-label="Previous image">
+            <svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M10 12l-4-4 4-4"/></svg>
+          </button>
+          <button id="gallery-next" class="gallery-arrow" aria-label="Next image">
+            <svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 12l4-4-4-4"/></svg>
+          </button>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+
+<!-- ══════════════════════════════════════════════════════════
+     6. TESTIMONIALS
+══════════════════════════════════════════════════════════ -->
+<section id="testimonials" aria-labelledby="testimonials-heading">
+  <div class="container">
+    <div class="section-header text-center reveal">
+      <span class="eyebrow" data-i18n="testimonials_eyebrow">From Operators We've Supported</span>
+      <h2 id="testimonials-heading" class="section-title" data-i18n="testimonials_title">Trusted by Agencies Worldwide</h2>
+    </div>
+
+    <div class="testimonials-carousel" aria-label="Testimonials">
+      <div class="testimonials-track">
+
+        <div class="testimonial-card">
+          <blockquote class="testimonial-quote" data-i18n="testimonials_t1_text">"The meal coordination was exactly what we needed. Our group had custom timing and dietary requirements — Dragon Umrah handled it without any drama. We'll be back for the next season."</blockquote>
+          <div class="testimonial-author">
+            <span class="testimonial-name" data-i18n="testimonials_t1_name">Ahmad Faruqi</span>
+            <span class="testimonial-role" data-i18n="testimonials_t1_role">Umrah Group Operator</span>
+            <span class="testimonial-country" data-i18n="testimonials_t1_country">🇲🇾 Malaysia</span>
+          </div>
+        </div>
+
+        <div class="testimonial-card">
+          <blockquote class="testimonial-quote" data-i18n="testimonials_t2_text">"We used them only for hotel coordination. The rates were better than what we could negotiate independently, and the location options were solid. Straightforward to work with."</blockquote>
+          <div class="testimonial-author">
+            <span class="testimonial-name" data-i18n="testimonials_t2_name">Nursultan Bekova</span>
+            <span class="testimonial-role" data-i18n="testimonials_t2_role">Travel Agency Manager</span>
+            <span class="testimonial-country" data-i18n="testimonials_t2_country">🇰🇿 Kazakhstan</span>
+          </div>
+        </div>
+
+        <div class="testimonial-card">
+          <blockquote class="testimonial-quote" data-i18n="testimonials_t3_text">"We organized a community group of 85 pilgrims. The pilgrim kits with our logo were a great touch — quality was good, price was fair. Alhamdulillah, everything ran smoothly."</blockquote>
+          <div class="testimonial-author">
+            <span class="testimonial-name" data-i18n="testimonials_t3_name">Tariq Osman</span>
+            <span class="testimonial-role" data-i18n="testimonials_t3_role">Community Travel Planner</span>
+            <span class="testimonial-country" data-i18n="testimonials_t3_country">🇬🇧 United Kingdom</span>
+          </div>
+        </div>
+
+        <div class="testimonial-card">
+          <blockquote class="testimonial-quote" data-i18n="testimonials_t4_text">"We needed transport support for late arrivals and a group meal setup on short notice. They handled it. Not the easiest request but they made it work."</blockquote>
+          <div class="testimonial-author">
+            <span class="testimonial-name" data-i18n="testimonials_t4_name">Siti Rahimah</span>
+            <span class="testimonial-role" data-i18n="testimonials_t4_role">Umrah Coordinator</span>
+            <span class="testimonial-country" data-i18n="testimonials_t4_country">🇮🇩 Indonesia</span>
+          </div>
+        </div>
+
+        <div class="testimonial-card">
+          <blockquote class="testimonial-quote" data-i18n="testimonials_t5_text">"Practical, honest coordination. We didn't need the full package — just meals and kits — and they were fine with that. No pressure to add services we didn't need."</blockquote>
+          <div class="testimonial-author">
+            <span class="testimonial-name" data-i18n="testimonials_t5_name">Mehmet Yildirim</span>
+            <span class="testimonial-role" data-i18n="testimonials_t5_role">Private Group Organizer</span>
+            <span class="testimonial-country" data-i18n="testimonials_t5_country">🇺🇸 United States</span>
+          </div>
+        </div>
+
+      </div>
+    </div>
+
+    <div class="testimonials-nav">
+      <button id="test-prev" class="gallery-arrow" aria-label="Previous testimonial">
+        <svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M10 12l-4-4 4-4"/></svg>
+      </button>
+      <button id="test-next" class="gallery-arrow" aria-label="Next testimonial">
+        <svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 12l4-4-4-4"/></svg>
+      </button>
+    </div>
+  </div>
+</section>
+
+
+<!-- ══════════════════════════════════════════════════════════
+     7. CONTACT SECTION
+══════════════════════════════════════════════════════════ -->
+<section id="contact" aria-labelledby="contact-heading">
+  <div class="container">
+    <div class="section-header reveal">
+      <span class="eyebrow" data-i18n="contact_eyebrow">Get in Touch</span>
+      <h2 id="contact-heading" class="section-title" data-i18n="contact_title">Start Your Coordination</h2>
+      <p class="section-subtitle" data-i18n="contact_subtitle">Three ways to reach us — choose what works best for you.</p>
+    </div>
+
+    <div class="contact-grid">
+      <!-- Left: Contact info cards + map -->
+      <div class="contact-info">
+
+        <div class="contact-card">
+          <div class="contact-card-label" data-i18n="contact_whatsapp_label">Fastest Response</div>
+          <div class="contact-card-title" data-i18n="contact_whatsapp_title">Chat on WhatsApp</div>
+          <p class="contact-card-desc" data-i18n="contact_whatsapp_desc">For quick questions and immediate coordination, WhatsApp is the best way to reach us.</p>
+          <a href="#" data-whatsapp="Hello Dragon Umrah, I would like to inquire about your ground support services." class="contact-card-action">
+            <span data-i18n="contact_whatsapp_btn">Open WhatsApp</span>
+            <svg viewBox="0 0 14 14" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M1 7h12M7 1l6 6-6 6"/></svg>
+          </a>
+        </div>
+
+        <div class="contact-card">
+          <div class="contact-card-label" data-i18n="contact_email_label">Email</div>
+          <div class="contact-card-title" data-i18n="contact_email_title">Send an Email</div>
+          <p class="contact-card-desc" data-i18n="contact_email_desc">Prefer email? Reach us directly. We typically respond within one business day.</p>
+          <a href="mailto:liuditata@gmail.com" class="contact-card-action">
+            liuditata@gmail.com
+            <svg viewBox="0 0 14 14" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M1 7h12M7 1l6 6-6 6"/></svg>
+          </a>
+        </div>
+
+        <div class="contact-card">
+          <div class="contact-card-label" data-i18n="contact_address_label">Location</div>
+          <div class="contact-card-title" data-i18n="contact_address_title">Based in Makkah</div>
+          <p class="contact-card-desc" data-i18n="contact_address_desc">Makkah al-Mukarramah, Saudi Arabia</p>
+        </div>
+
+        <!-- Map embed -->
+        <div class="contact-map">
+          <iframe
+            src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d14914.678985026217!2d39.8158!3d21.3891!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x15c204b71b0a851f%3A0x93c1b2f7e0d3e5a0!2sMakkah%20al-Mukarramah!5e0!3m2!1sen!2ssa!4v1699999999999!5m2!1sen!2ssa"
+            allowfullscreen=""
+            loading="lazy"
+            referrerpolicy="no-referrer-when-downgrade"
+            title="Dragon Umrah location in Makkah"
+            aria-label="Map showing Makkah, Saudi Arabia">
+          </iframe>
+        </div>
+
+      </div>
+
+      <!-- Right: General inquiry form -->
+      <div class="contact-form-box">
+        <h3 class="contact-form-title" data-i18n="contact_form_title">General Inquiry</h3>
+        <form class="service-form" id="contact-general-form" action="https://formsubmit.co/liuditata@gmail.com" method="POST" novalidate>
+          <input type="hidden" name="_captcha" value="false">
+          <input type="hidden" name="_subject" value="Dragon Umrah — General Inquiry">
+          <input type="hidden" name="_service" value="General">
+          <input type="text" name="_honey" style="display:none">
+
+          <div class="form-row">
+            <div class="form-group">
+              <label class="form-label" data-i18n="contact_form_name">Your Name</label>
+              <input type="text" name="name" class="form-control" data-i18n-placeholder="contact_form_name" placeholder="Your Name" required>
+            </div>
+            <div class="form-group">
+              <label class="form-label" data-i18n="contact_form_company">Company / Agency</label>
+              <input type="text" name="company" class="form-control" data-i18n-placeholder="contact_form_company" placeholder="Company / Agency">
+            </div>
+          </div>
+          <div class="form-row">
+            <div class="form-group">
+              <label class="form-label" data-i18n="contact_form_country">Country</label>
+              <input type="text" name="country" class="form-control" data-i18n-placeholder="contact_form_country" placeholder="Country" required>
+            </div>
+            <div class="form-group">
+              <label class="form-label" data-i18n="contact_form_phone">WhatsApp / Phone</label>
+              <input type="tel" name="phone" class="form-control" data-i18n-placeholder="contact_form_phone" placeholder="WhatsApp / Phone">
+            </div>
+          </div>
+          <div class="form-group">
+            <label class="form-label" data-i18n="contact_form_email">Email Address</label>
+            <input type="email" name="email" class="form-control" data-i18n-placeholder="contact_form_email" placeholder="Email Address" required>
+          </div>
+          <div class="form-group">
+            <label class="form-label" data-i18n="contact_form_service">Service Interest</label>
+            <div class="contact-checkboxes">
+              <label class="contact-checkbox">
+                <input type="checkbox" name="interest_hotel" value="Hotel Support">
+                <span data-i18n="contact_service_hotel">Hotel Support</span>
+              </label>
+              <label class="contact-checkbox">
+                <input type="checkbox" name="interest_meal" value="Meal Coordination">
+                <span data-i18n="contact_service_meal">Meal Coordination</span>
+              </label>
+              <label class="contact-checkbox">
+                <input type="checkbox" name="interest_transport" value="Transport Support">
+                <span data-i18n="contact_service_transport">Transport Support</span>
+              </label>
+              <label class="contact-checkbox">
+                <input type="checkbox" name="interest_kits" value="Pilgrim Kits">
+                <span data-i18n="contact_service_kits">Pilgrim Kits</span>
+              </label>
+            </div>
+          </div>
+          <div class="form-group">
+            <label class="form-label" data-i18n="contact_form_message">Your Message</label>
+            <textarea name="message" class="form-control" rows="4" data-i18n-placeholder="contact_form_message" placeholder="Your Message"></textarea>
+          </div>
+          <button type="submit" class="form-submit-btn" data-i18n="contact_form_submit">Send Inquiry</button>
+        </form>
+        <div class="form-success-msg" data-i18n="contact_form_success">Message sent! We'll get back to you shortly.</div>
+      </div>
+    </div>
+  </div>
+</section>
+
+
+<!-- ══════════════════════════════════════════════════════════
+     8. FAQ SECTION
+══════════════════════════════════════════════════════════ -->
+<section id="faq" aria-labelledby="faq-heading">
+  <div class="container">
+    <div class="section-header text-center reveal">
+      <span class="eyebrow" data-i18n="faq_eyebrow">Common Questions</span>
+      <h2 id="faq-heading" class="section-title" data-i18n="faq_title">Things Operators Usually Ask</h2>
+      <div class="section-divider" aria-hidden="true"></div>
+    </div>
+
+    <div class="faq-list" role="list">
+
+      <div class="faq-item" role="listitem">
+        <div class="faq-question" role="button" tabindex="0" aria-expanded="false">
+          <span data-i18n="faq_q1">Are you a travel agency that sells Umrah packages?</span>
+          <div class="faq-arrow" aria-hidden="true">
+            <svg viewBox="0 0 14 14" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"><path d="M7 1v12M1 7h12"/></svg>
+          </div>
+        </div>
+        <div class="faq-answer"><div class="faq-answer-inner" data-i18n="faq_a1">No. Dragon Umrah does not sell Umrah packages to individual pilgrims. We are a Makkah-based ground support provider that works behind the scenes with Umrah operators, travel agencies, and group organizers.</div></div>
+      </div>
+
+      <div class="faq-item" role="listitem">
+        <div class="faq-question" role="button" tabindex="0" aria-expanded="false">
+          <span data-i18n="faq_q2">Can I use just one service rather than everything?</span>
+          <div class="faq-arrow" aria-hidden="true">
+            <svg viewBox="0 0 14 14" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"><path d="M7 1v12M1 7h12"/></svg>
+          </div>
+        </div>
+        <div class="faq-answer"><div class="faq-answer-inner" data-i18n="faq_a2">Yes, absolutely. Our services are fully modular. You can engage us for hotel coordination only, meals only, transport only, or pilgrim kits only.</div></div>
+      </div>
+
+      <div class="faq-item" role="listitem">
+        <div class="faq-question" role="button" tabindex="0" aria-expanded="false">
+          <span data-i18n="faq_q3">Who are your typical clients?</span>
+          <div class="faq-arrow" aria-hidden="true">
+            <svg viewBox="0 0 14 14" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"><path d="M7 1v12M1 7h12"/></svg>
+          </div>
+        </div>
+        <div class="faq-answer"><div class="faq-answer-inner" data-i18n="faq_a3">Our clients are Umrah operators, licensed travel agencies, private group organizers, community-led Umrah groups, and on-the-ground coordinators.</div></div>
+      </div>
+
+      <div class="faq-item" role="listitem">
+        <div class="faq-question" role="button" tabindex="0" aria-expanded="false">
+          <span data-i18n="faq_q4">How flexible is the coordination?</span>
+          <div class="faq-arrow" aria-hidden="true">
+            <svg viewBox="0 0 14 14" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"><path d="M7 1v12M1 7h12"/></svg>
+          </div>
+        </div>
+        <div class="faq-answer"><div class="faq-answer-inner" data-i18n="faq_a4">Quite flexible. We're accustomed to working with different group sizes, timelines, and custom requirements.</div></div>
+      </div>
+
+      <div class="faq-item" role="listitem">
+        <div class="faq-question" role="button" tabindex="0" aria-expanded="false">
+          <span data-i18n="faq_q5">Can you handle last-minute changes or emergencies?</span>
+          <div class="faq-arrow" aria-hidden="true">
+            <svg viewBox="0 0 14 14" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"><path d="M7 1v12M1 7h12"/></svg>
+          </div>
+        </div>
+        <div class="faq-answer"><div class="faq-answer-inner" data-i18n="faq_a5">Yes. Being based in Makkah means we can respond in real time. Our team is on the ground and available to handle changes, delays, and unexpected needs.</div></div>
+      </div>
+
+      <div class="faq-item" role="listitem">
+        <div class="faq-question" role="button" tabindex="0" aria-expanded="false">
+          <span data-i18n="faq_q6">Can working with you help reduce our ground operation costs?</span>
+          <div class="faq-arrow" aria-hidden="true">
+            <svg viewBox="0 0 14 14" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"><path d="M7 1v12M1 7h12"/></svg>
+          </div>
+        </div>
+        <div class="faq-answer"><div class="faq-answer-inner" data-i18n="faq_a6">In most cases, yes. Our local relationships allow us to access rates and coordination efficiency that individual operators often can't match independently.</div></div>
+      </div>
+
+      <div class="faq-item" role="listitem">
+        <div class="faq-question" role="button" tabindex="0" aria-expanded="false">
+          <span data-i18n="faq_q7">How do I get started?</span>
+          <div class="faq-arrow" aria-hidden="true">
+            <svg viewBox="0 0 14 14" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"><path d="M7 1v12M1 7h12"/></svg>
+          </div>
+        </div>
+        <div class="faq-answer"><div class="faq-answer-inner" data-i18n="faq_a7">The easiest way is to contact us via WhatsApp or fill in the inquiry form. Tell us about your group size, travel dates, and services you're interested in.</div></div>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+
+<!-- ══════════════════════════════════════════════════════════
+     9. PARTNER STRIP
+══════════════════════════════════════════════════════════ -->
+<section id="partners" aria-labelledby="partners-heading">
+  <div class="partners-header container">
+    <span class="eyebrow" data-i18n="partners_eyebrow">Markets We Serve</span>
+    <p class="partners-title" id="partners-heading" data-i18n="partners_title">Supporting Operators Across the World</p>
+  </div>
+  <div class="partners-strip-wrap">
+    <div class="partners-strip" role="list" aria-label="Partner markets">
+      <!-- Flags — use emoji or replace with img src -->
+      <div class="partner-flag" role="listitem" title="Malaysia" aria-label="Malaysia">🇲🇾</div>
+      <div class="partner-flag" role="listitem" title="Indonesia" aria-label="Indonesia">🇮🇩</div>
+      <div class="partner-flag" role="listitem" title="Kazakhstan" aria-label="Kazakhstan">🇰🇿</div>
+      <div class="partner-flag" role="listitem" title="Uzbekistan" aria-label="Uzbekistan">🇺🇿</div>
+      <div class="partner-flag" role="listitem" title="Thailand" aria-label="Thailand">🇹🇭</div>
+      <div class="partner-flag" role="listitem" title="Turkey" aria-label="Turkey">🇹🇷</div>
+      <div class="partner-flag" role="listitem" title="United Kingdom" aria-label="United Kingdom">🇬🇧</div>
+      <div class="partner-flag" role="listitem" title="United States" aria-label="United States">🇺🇸</div>
+      <div class="partner-flag" role="listitem" title="Saudi Arabia" aria-label="Saudi Arabia">🇸🇦</div>
+      <div class="partner-flag" role="listitem" title="Bangladesh" aria-label="Bangladesh">🇧🇩</div>
+      <div class="partner-flag" role="listitem" title="Pakistan" aria-label="Pakistan">🇵🇰</div>
+      <div class="partner-flag" role="listitem" title="India" aria-label="India">🇮🇳</div>
+    </div>
+  </div>
+</section>
+
+
+<!-- ══════════════════════════════════════════════════════════
+     10. FOOTER
+══════════════════════════════════════════════════════════ -->
+<footer id="footer" role="contentinfo">
+  <div class="container">
+    <div class="footer-grid">
+
+      <!-- Brand -->
+      <div class="footer-brand">
+        <div class="footer-logo">
+          <img src="../assets/images/logo-white.png" alt="Dragon Umrah logo">
+          <span class="footer-logo-text">Dragon Umrah</span>
+        </div>
+        <p class="footer-tagline" data-i18n="footer_tagline">Makkah-based modular ground support for Umrah operators, agencies, and group organizers. Not a travel agency — the team behind your operations.</p>
+        <a href="#" data-whatsapp="Hello Dragon Umrah, I'd like to inquire about your ground support services." class="footer-whatsapp">
+          <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413Z"/></svg>
+          <span data-i18n="footer_whatsapp_cta">Chat on WhatsApp</span>
+        </a>
+      </div>
+
+      <!-- Quick Links -->
+      <div>
+        <div class="footer-col-title" data-i18n="footer_quick_links">Quick Links</div>
+        <nav class="footer-links" aria-label="Footer quick links">
+          <a href="#services" data-i18n="nav_services">Services</a>
+          <a href="#workflow" data-i18n="nav_workflow">How We Work</a>
+          <a href="#gallery" data-i18n="nav_gallery">Gallery</a>
+          <a href="#faq" data-i18n="nav_faq">FAQ</a>
+          <a href="#contact" data-i18n="nav_contact">Contact</a>
+        </nav>
+      </div>
+
+      <!-- Services -->
+      <div>
+        <div class="footer-col-title" data-i18n="footer_services_title">Our Services</div>
+        <nav class="footer-links" aria-label="Footer service links">
+          <a href="#service-hotel" data-i18n="service_hotel_label">Hotel Support</a>
+          <a href="#service-meal" data-i18n="service_meal_label">Meal Coordination</a>
+          <a href="#service-transport" data-i18n="service_transport_label">Transport Support</a>
+          <a href="#service-kits" data-i18n="service_kits_label">Pilgrim Kits</a>
+        </nav>
+      </div>
+
+      <!-- Contact -->
+      <div>
+        <div class="footer-col-title" data-i18n="footer_contact_title">Contact</div>
+        <div class="footer-links">
+          <a href="mailto:liuditata@gmail.com">liuditata@gmail.com</a>
+          <a href="#" data-whatsapp="">WhatsApp</a>
+          <span style="color:var(--text-muted);font-size:0.85rem;">Makkah al-Mukarramah,<br>Saudi Arabia</span>
+        </div>
+      </div>
+
+    </div>
+
+    <div class="footer-bottom">
+      <p class="footer-copyright" data-i18n="footer_copyright">© 2025 Dragon Umrah. All rights reserved. Makkah, Saudi Arabia.</p>
+    </div>
+  </div>
+</footer>
+
+
+<!-- ══════════════════════════════════════════════════════════
+     SERVICE MODALS
+══════════════════════════════════════════════════════════ -->
+
+<!-- Hotel Modal -->
+<div id="modal-hotel" class="modal-overlay" role="dialog" aria-modal="true" aria-labelledby="modal-hotel-title">
+  <div class="modal-box">
+    <div class="modal-header">
+      <h2 class="modal-title" id="modal-hotel-title" data-i18n="form_hotel_title">Request Hotel Support</h2>
+      <button class="modal-close" aria-label="Close modal">
+        <svg viewBox="0 0 14 14" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M1 1l12 12M13 1L1 13"/></svg>
+      </button>
+    </div>
+    <form class="service-form" action="https://formsubmit.co/liuditata@gmail.com" method="POST" novalidate>
+      <input type="hidden" name="_captcha" value="false">
+      <input type="hidden" name="_subject" value="Dragon Umrah — Hotel Support Request">
+      <input type="hidden" name="_service" value="Hotel Support">
+      <input type="text" name="_honey" style="display:none">
+      <div class="form-row">
+        <div class="form-group">
+          <label class="form-label" data-i18n="form_name">Full Name</label>
+          <input type="text" name="name" class="form-control" required>
+        </div>
+        <div class="form-group">
+          <label class="form-label" data-i18n="form_company">Company / Agency</label>
+          <input type="text" name="company" class="form-control">
+        </div>
+      </div>
+      <div class="form-row">
+        <div class="form-group">
+          <label class="form-label" data-i18n="form_country">Country</label>
+          <input type="text" name="country" class="form-control" required>
+        </div>
+        <div class="form-group">
+          <label class="form-label" data-i18n="form_phone">WhatsApp / Phone</label>
+          <input type="tel" name="phone" class="form-control">
+        </div>
+      </div>
+      <div class="form-group">
+        <label class="form-label" data-i18n="form_email">Email</label>
+        <input type="email" name="email" class="form-control" required>
+      </div>
+      <div class="form-row">
+        <div class="form-group">
+          <label class="form-label" data-i18n="form_dates">Travel Dates</label>
+          <input type="text" name="dates" class="form-control" placeholder="e.g. 15 Mar – 25 Mar">
+        </div>
+        <div class="form-group">
+          <label class="form-label" data-i18n="form_group_size">Group Size</label>
+          <input type="text" name="group_size" class="form-control" placeholder="e.g. 45">
+        </div>
+      </div>
+      <div class="form-row">
+        <div class="form-group">
+          <label class="form-label" data-i18n="form_hotel_pref">Hotel Preference</label>
+          <select name="hotel_preference" class="form-control">
+            <option value="economy" data-i18n="form_hotel_pref_economy">Economy / Mid-range</option>
+            <option value="premium" data-i18n="form_hotel_pref_premium">Premium / Near Haram</option>
+            <option value="both" data-i18n="form_hotel_pref_both">Both options for comparison</option>
+          </select>
+        </div>
+        <div class="form-group">
+          <label class="form-label" data-i18n="form_budget">Budget (USD)</label>
+          <input type="text" name="budget" class="form-control" placeholder="e.g. 50–80/night/room">
+        </div>
+      </div>
+      <div class="form-group">
+        <label class="form-label" data-i18n="form_notes">Additional Notes</label>
+        <textarea name="notes" class="form-control" rows="3"></textarea>
+      </div>
+      <button type="submit" class="form-submit-btn" data-i18n="form_submit">Submit Request</button>
+    </form>
+    <div class="form-success-msg" data-i18n="form_success">Request submitted! We'll be in touch shortly.</div>
+  </div>
+</div>
+
+<!-- Meal Modal -->
+<div id="modal-meal" class="modal-overlay" role="dialog" aria-modal="true" aria-labelledby="modal-meal-title">
+  <div class="modal-box">
+    <div class="modal-header">
+      <h2 class="modal-title" id="modal-meal-title" data-i18n="form_meal_title">Request Meal Support</h2>
+      <button class="modal-close" aria-label="Close modal">
+        <svg viewBox="0 0 14 14" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M1 1l12 12M13 1L1 13"/></svg>
+      </button>
+    </div>
+    <form class="service-form" action="https://formsubmit.co/liuditata@gmail.com" method="POST" novalidate>
+      <input type="hidden" name="_captcha" value="false">
+      <input type="hidden" name="_subject" value="Dragon Umrah — Meal Support Request">
+      <input type="hidden" name="_service" value="Meal Support">
+      <input type="text" name="_honey" style="display:none">
+      <div class="form-row">
+        <div class="form-group">
+          <label class="form-label" data-i18n="form_name">Full Name</label>
+          <input type="text" name="name" class="form-control" required>
+        </div>
+        <div class="form-group">
+          <label class="form-label" data-i18n="form_company">Company / Agency</label>
+          <input type="text" name="company" class="form-control">
+        </div>
+      </div>
+      <div class="form-row">
+        <div class="form-group">
+          <label class="form-label" data-i18n="form_country">Country</label>
+          <input type="text" name="country" class="form-control" required>
+        </div>
+        <div class="form-group">
+          <label class="form-label" data-i18n="form_phone">WhatsApp / Phone</label>
+          <input type="tel" name="phone" class="form-control">
+        </div>
+      </div>
+      <div class="form-group">
+        <label class="form-label" data-i18n="form_email">Email</label>
+        <input type="email" name="email" class="form-control" required>
+      </div>
+      <div class="form-row">
+        <div class="form-group">
+          <label class="form-label" data-i18n="form_dates">Service Timing / Dates</label>
+          <input type="text" name="dates" class="form-control" placeholder="e.g. Daily 15–25 Mar">
+        </div>
+        <div class="form-group">
+          <label class="form-label" data-i18n="form_group_size">Group Size</label>
+          <input type="text" name="group_size" class="form-control" placeholder="e.g. 120">
+        </div>
+      </div>
+      <div class="form-row">
+        <div class="form-group">
+          <label class="form-label" data-i18n="form_meal_type">Meal Type</label>
+          <select name="meal_type" class="form-control">
+            <option value="buffet" data-i18n="form_meal_buffet">Buffet</option>
+            <option value="packed" data-i18n="form_meal_packed">Packed Meals</option>
+            <option value="custom" data-i18n="form_meal_custom">Custom / Mixed</option>
+          </select>
+        </div>
+        <div class="form-group">
+          <label class="form-label" data-i18n="form_budget">Budget (USD/person/meal)</label>
+          <input type="text" name="budget" class="form-control" placeholder="e.g. 5–8">
+        </div>
+      </div>
+      <div class="form-group">
+        <label class="form-label" data-i18n="form_notes">Additional Notes</label>
+        <textarea name="notes" class="form-control" rows="3" placeholder="Dietary requirements, timing preferences, etc."></textarea>
+      </div>
+      <button type="submit" class="form-submit-btn" data-i18n="form_submit">Submit Request</button>
+    </form>
+    <div class="form-success-msg" data-i18n="form_success">Request submitted! We'll be in touch shortly.</div>
+  </div>
+</div>
+
+<!-- Transport Modal -->
+<div id="modal-transport" class="modal-overlay" role="dialog" aria-modal="true" aria-labelledby="modal-transport-title">
+  <div class="modal-box">
+    <div class="modal-header">
+      <h2 class="modal-title" id="modal-transport-title" data-i18n="form_transport_title">Request Transport Support</h2>
+      <button class="modal-close" aria-label="Close modal">
+        <svg viewBox="0 0 14 14" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M1 1l12 12M13 1L1 13"/></svg>
+      </button>
+    </div>
+    <form class="service-form" action="https://formsubmit.co/liuditata@gmail.com" method="POST" novalidate>
+      <input type="hidden" name="_captcha" value="false">
+      <input type="hidden" name="_subject" value="Dragon Umrah — Transport Support Request">
+      <input type="hidden" name="_service" value="Transport Support">
+      <input type="text" name="_honey" style="display:none">
+      <div class="form-row">
+        <div class="form-group">
+          <label class="form-label" data-i18n="form_name">Full Name</label>
+          <input type="text" name="name" class="form-control" required>
+        </div>
+        <div class="form-group">
+          <label class="form-label" data-i18n="form_company">Company / Agency</label>
+          <input type="text" name="company" class="form-control">
+        </div>
+      </div>
+      <div class="form-row">
+        <div class="form-group">
+          <label class="form-label" data-i18n="form_country">Country</label>
+          <input type="text" name="country" class="form-control" required>
+        </div>
+        <div class="form-group">
+          <label class="form-label" data-i18n="form_phone">WhatsApp / Phone</label>
+          <input type="tel" name="phone" class="form-control">
+        </div>
+      </div>
+      <div class="form-group">
+        <label class="form-label" data-i18n="form_email">Email</label>
+        <input type="email" name="email" class="form-control" required>
+      </div>
+      <div class="form-row">
+        <div class="form-group">
+          <label class="form-label" data-i18n="form_dates">Travel Date</label>
+          <input type="text" name="date" class="form-control" placeholder="e.g. 15 Mar 2025">
+        </div>
+        <div class="form-group">
+          <label class="form-label" data-i18n="form_group_size">Group Size</label>
+          <input type="text" name="group_size" class="form-control" placeholder="e.g. 30">
+        </div>
+      </div>
+      <div class="form-row">
+        <div class="form-group">
+          <label class="form-label" data-i18n="form_vehicle_type">Vehicle Type</label>
+          <input type="text" name="vehicle_type" class="form-control" placeholder="e.g. Bus, Van, Minivan">
+        </div>
+        <div class="form-group">
+          <label class="form-label" data-i18n="form_route">Route / Locations</label>
+          <input type="text" name="route" class="form-control" placeholder="e.g. KAIA → Hotel → Haram">
+        </div>
+      </div>
+      <div class="form-group">
+        <label class="form-label" data-i18n="form_notes">Additional Notes</label>
+        <textarea name="notes" class="form-control" rows="3"></textarea>
+      </div>
+      <button type="submit" class="form-submit-btn" data-i18n="form_submit">Submit Request</button>
+    </form>
+    <div class="form-success-msg" data-i18n="form_success">Request submitted! We'll be in touch shortly.</div>
+  </div>
+</div>
+
+<!-- Kits Modal -->
+<div id="modal-kits" class="modal-overlay" role="dialog" aria-modal="true" aria-labelledby="modal-kits-title">
+  <div class="modal-box">
+    <div class="modal-header">
+      <h2 class="modal-title" id="modal-kits-title" data-i18n="form_kits_title">Custom Pilgrim Kit Request</h2>
+      <button class="modal-close" aria-label="Close modal">
+        <svg viewBox="0 0 14 14" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M1 1l12 12M13 1L1 13"/></svg>
+      </button>
+    </div>
+    <form class="service-form" action="https://formsubmit.co/liuditata@gmail.com" method="POST" novalidate>
+      <input type="hidden" name="_captcha" value="false">
+      <input type="hidden" name="_subject" value="Dragon Umrah — Pilgrim Kit Request">
+      <input type="hidden" name="_service" value="Pilgrim Kits">
+      <input type="text" name="_honey" style="display:none">
+      <div class="form-row">
+        <div class="form-group">
+          <label class="form-label" data-i18n="form_name">Full Name</label>
+          <input type="text" name="name" class="form-control" required>
+        </div>
+        <div class="form-group">
+          <label class="form-label" data-i18n="form_company">Company / Agency</label>
+          <input type="text" name="company" class="form-control">
+        </div>
+      </div>
+      <div class="form-row">
+        <div class="form-group">
+          <label class="form-label" data-i18n="form_country">Country</label>
+          <input type="text" name="country" class="form-control" required>
+        </div>
+        <div class="form-group">
+          <label class="form-label" data-i18n="form_phone">WhatsApp / Phone</label>
+          <input type="tel" name="phone" class="form-control">
+        </div>
+      </div>
+      <div class="form-group">
+        <label class="form-label" data-i18n="form_email">Email</label>
+        <input type="email" name="email" class="form-control" required>
+      </div>
+      <div class="form-row">
+        <div class="form-group">
+          <label class="form-label" data-i18n="form_quantity">Estimated Quantity</label>
+          <input type="text" name="quantity" class="form-control" placeholder="e.g. 200 kits">
+        </div>
+        <div class="form-group">
+          <label class="form-label" data-i18n="form_budget">Budget (USD/kit)</label>
+          <input type="text" name="budget" class="form-control" placeholder="e.g. 8–12">
+        </div>
+      </div>
+      <div class="form-group">
+        <label class="form-label" data-i18n="form_branding">Branding Requirements</label>
+        <input type="text" name="branding" class="form-control" placeholder="e.g. Logo on bag, color: green/gold">
+      </div>
+      <div class="form-group">
+        <label class="form-label" data-i18n="form_production">Production Preference</label>
+        <select name="production" class="form-control">
+          <option value="local" data-i18n="form_local">Local (Jeddah)</option>
+          <option value="china" data-i18n="form_china">Bulk from China</option>
+          <option value="either" data-i18n="form_either">Either / Advise Me</option>
+        </select>
+      </div>
+      <div class="form-group">
+        <label class="form-label" data-i18n="form_notes">Additional Notes</label>
+        <textarea name="notes" class="form-control" rows="3" placeholder="Kit contents, special items, delivery location, etc."></textarea>
+      </div>
+      <button type="submit" class="form-submit-btn" data-i18n="form_submit">Submit Request</button>
+    </form>
+    <div class="form-success-msg" data-i18n="form_success">Request submitted! We'll be in touch shortly.</div>
+  </div>
+</div>
+
+<!-- Contact Modal (from hero CTA) -->
+<div id="modal-contact" class="modal-overlay" role="dialog" aria-modal="true" aria-labelledby="modal-contact-title">
+  <div class="modal-box">
+    <div class="modal-header">
+      <h2 class="modal-title" id="modal-contact-title" data-i18n="contact_form_title">General Inquiry</h2>
+      <button class="modal-close" aria-label="Close modal">
+        <svg viewBox="0 0 14 14" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M1 1l12 12M13 1L1 13"/></svg>
+      </button>
+    </div>
+    <form class="service-form" action="https://formsubmit.co/liuditata@gmail.com" method="POST" novalidate>
+      <input type="hidden" name="_captcha" value="false">
+      <input type="hidden" name="_subject" value="Dragon Umrah — Inquiry">
+      <input type="hidden" name="_service" value="General Inquiry">
+      <input type="text" name="_honey" style="display:none">
+      <div class="form-row">
+        <div class="form-group">
+          <label class="form-label" data-i18n="form_name">Full Name</label>
+          <input type="text" name="name" class="form-control" required>
+        </div>
+        <div class="form-group">
+          <label class="form-label" data-i18n="form_company">Company / Agency</label>
+          <input type="text" name="company" class="form-control">
+        </div>
+      </div>
+      <div class="form-row">
+        <div class="form-group">
+          <label class="form-label" data-i18n="form_country">Country</label>
+          <input type="text" name="country" class="form-control" required>
+        </div>
+        <div class="form-group">
+          <label class="form-label" data-i18n="form_phone">WhatsApp / Phone</label>
+          <input type="tel" name="phone" class="form-control">
+        </div>
+      </div>
+      <div class="form-group">
+        <label class="form-label" data-i18n="form_email">Email</label>
+        <input type="email" name="email" class="form-control" required>
+      </div>
+      <div class="form-group">
+        <label class="form-label" data-i18n="form_notes">How can we help?</label>
+        <textarea name="message" class="form-control" rows="4"></textarea>
+      </div>
+      <button type="submit" class="form-submit-btn" data-i18n="contact_form_submit">Send Inquiry</button>
+    </form>
+    <div class="form-success-msg" data-i18n="contact_form_success">Message sent! We'll get back to you shortly.</div>
+  </div>
+</div>
+
+
+<!-- ══════════════════════════════════════════════════════════
+     FLOATING WHATSAPP BUTTON
+══════════════════════════════════════════════════════════ -->
+<a href="#" data-whatsapp="" class="fab-whatsapp" aria-label="Contact Dragon Umrah on WhatsApp">
+  <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413Z"/></svg>
+</a>
+
+
+<!-- ══════════════════════════════════════════════════════════
+     SCRIPTS
+══════════════════════════════════════════════════════════ -->
+<script src="../assets/js/translations.js"></script>
+<script src="../assets/js/main.js"></script>
+
+<!-- ══════════════════════════════════════════════════════════
+     JSON-LD STRUCTURED DATA
+══════════════════════════════════════════════════════════ -->
+
+<!-- Schema 1: WebSite + LocalBusiness -->
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "WebSite",
+      "@id": "https://dragonumrah.com/#website",
+      "url": "https://dragonumrah.com/tr/",
+      "name": "Dragon Umrah",
+      "description": "B2B modular ground support for Umrah operators in Makkah",
+      "inLanguage": ["en", "ru", "ms", "id", "tr"]
+    },
+    {
+      "@type": "LocalBusiness",
+      "@id": "https://dragonumrah.com/#organization",
+      "name": "Dragon Umrah",
+      "url": "https://dragonumrah.com/",
+      "logo": {
+        "@type": "ImageObject",
+        "url": "https://dragonumrah.com/assets/images/logo.PNG"
+      },
+      "description": "Makkah-based B2B ground support provider for Umrah operators, travel agencies, and group organizers. Services: hotel coordination, meal support, transport, and custom pilgrim kits.",
+      "address": {
+        "@type": "PostalAddress",
+        "addressLocality": "Makkah",
+        "addressRegion": "Makkah Province",
+        "addressCountry": "SA"
+      },
+      "areaServed": {
+        "@type": "City",
+        "name": "Makkah"
+      },
+      "hasOfferCatalog": {
+        "@type": "OfferCatalog",
+        "name": "Umrah Ground Support Services",
+        "itemListElement": [
+          {
+            "@type": "Offer",
+            "itemOffered": {
+              "@type": "Service",
+              "name": "Hotel Coordination in Makkah",
+              "description": "Group hotel arrangements for Umrah operators — economy to premium, near Masjid al-Haram."
+            }
+          },
+          {
+            "@type": "Offer",
+            "itemOffered": {
+              "@type": "Service",
+              "name": "Meal Coordination",
+              "description": "Group meal support from restaurant partnerships to central kitchen — scalable from 20 to 2,000+ pilgrims."
+            }
+          },
+          {
+            "@type": "Offer",
+            "itemOffered": {
+              "@type": "Service",
+              "name": "Transport Coordination",
+              "description": "Airport transfers, Makkah-Madinah intercity, and local group movement support."
+            }
+          },
+          {
+            "@type": "Offer",
+            "itemOffered": {
+              "@type": "Service",
+              "name": "Custom Pilgrim Kits",
+              "description": "Branded Umrah kits with logo customization — local Jeddah preparation or bulk China sourcing."
+            }
+          }
+        ]
+      },
+      "contactPoint": {
+        "@type": "ContactPoint",
+        "contactType": "sales",
+        "availableLanguage": ["English", "Russian", "Malay", "Indonesian", "Turkish"]
+      },
+      "sameAs": []
+    }
+  ]
+}
+</script>
+
+<!-- Schema 2: FAQPage -->
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "mainEntity": [
+    {
+      "@type": "Question",
+      "name": "Are you a travel agency that sells Umrah packages?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "No. Dragon Umrah does not sell Umrah packages to individual pilgrims. We are a Makkah-based ground support provider that works behind the scenes with Umrah operators, travel agencies, and group organizers."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Can I use just one service rather than everything?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Yes, absolutely. Our services are fully modular. You can engage us for hotel coordination only, meals only, transport only, or pilgrim kits only."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Who are your typical clients?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Our clients are Umrah operators, licensed travel agencies, private group organizers, community-led Umrah groups, and on-the-ground coordinators."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "How flexible is the coordination?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Quite flexible. We are accustomed to working with different group sizes, timelines, and custom requirements."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Can you handle last-minute changes or emergencies?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Yes. Being based in Makkah means we can respond in real time. Our team is on the ground and available to handle changes, delays, and unexpected needs."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Can working with you help reduce our ground operation costs?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "In most cases, yes. Our local relationships allow us to access rates and coordination efficiency that individual operators often cannot match independently."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "How do I get started?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "The easiest way is to contact us via WhatsApp or fill in the inquiry form. Tell us about your group size, travel dates, and services you are interested in."
+      }
+    }
+  ]
+}
+</script>
+
+</body>
+</html>
